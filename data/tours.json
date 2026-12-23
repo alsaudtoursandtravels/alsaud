@@ -418,7 +418,7 @@
     "duration": "9 Nights / 10 Days",
     "price": null,
     "dates": "Last batch: 6 – 15 Nov 2026 (Diwali special)",
-    "status": "past",
+    "status": "active",
     "date_note": "Ask us for the next group departure.",
     "badge": "Group Tour",
     "poster": "uzbekistan",
@@ -440,7 +440,8 @@
       "Group tour",
       "Travel support"
     ],
-    "exclusions": []
+    "exclusions": [],
+    "featured": false
   },
   {
     "slug": "isra-wal-meraj-al-quds-jordan",
